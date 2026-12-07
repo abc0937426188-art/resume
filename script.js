@@ -643,6 +643,23 @@ document.addEventListener('DOMContentLoaded', () => {
         `🏆 <strong>實戰價值</strong>：引證工研院、IFR、SEMI 等官方數據，展現宏觀產業趨勢判讀力！`
     },
     {
+      id: 'porridge-calculator',
+      name: '【我家是賣粥的】商業損益兩平與利潤模擬儀表板',
+      keywords: ['賣粥', '我家是賣粥的', '損益兩平', '損益', '計算機', '儀表板', 'calculator', 'chart', 'cvp', '毛利', '安全邊際', '專案成果', '第二個專案'],
+      targetId: 'project-porridge-calculator',
+      actionTitle: '專案 02：【我家是賣粥的】損益兩平儀表板',
+      actionSubtitle: '4 參數滑桿連動 × Chart.js 交叉曲線 × AI 經營診斷',
+      icon: 'calculator',
+      color: 'cyan',
+      response: `<strong>【專案 02 ｜ 我家是賣粥的：商業損益兩平與利潤模擬儀表板】</strong><br><br>` +
+        `📌 <strong>專案定位</strong>：將家庭餐飲營運與企業管理 CVP 本量利分析結合之純前端互動財務儀表板。<br>` +
+        `⚙️ <strong>核心功能規格</strong>：<br>` +
+        `• <strong>商業情境預設</strong>：月固定成本 NT$ 100,000、平均售價 NT$ 150/件、單位變動成本 NT$ 9/件（損益兩平點 710 件/月）。<br>` +
+        `• <strong>4 維度即時控制面板</strong>：滑桿與數字框雙向連動，即時更新三大 KPI（損益兩平銷量、營業額、翡翠綠/警示紅月淨利）。<br>` +
+        `• <strong>Chart.js 動態交叉圖</strong>：即時繪製總營收線與總成本線交點，懸停檢視各銷量利潤明細與 AI 白話決策建議。<br>` +
+        `🚀 <strong>體驗方式</strong>：點擊下方按鈕前往專案展示卡片，即可開啟 <code>calculator.html</code> 實際操作！`
+    },
+    {
       id: 'combat',
       name: '核心專業職能評估矩陣',
       keywords: ['能力', '專長', '指標', '戰力', '評估', '職能', 'matrix', '技能', '分數', '等級', '公差掌控', '平衡', '戰術'],
@@ -1043,12 +1060,14 @@ document.addEventListener('DOMContentLoaded', () => {
           `陳明渙擁有<strong>「微米精密工藝」</strong>、<strong>「現場商管營運」</strong>與<strong>「產業深度研調」</strong>三大硬實力：<br><br>` +
           `1. <strong>上銀科技 3年高精密精修實績</strong>：微米幾何公差檢驗、手工鏟花、傳動元件異常調校。<br>` +
           `2. <strong>家庭餐廳第一線營運管理</strong>：尖峰高壓調度、客訴危機處理、原物料耗損與金流把關。<br>` +
-          `3. <strong>2026 傳動、機器人與半導體產業剖析</strong>：引證工研院/IFR官方數據之深度研調報告。<br>` +
-          `4. <strong>文武雙修生活極限探索</strong>：重機巡航、鋼琴十指演奏、萬呎跳傘與30米深潛。<br><br>` +
+          `3. <strong>專案 01｜2026 傳動、機器人與半導體產業剖析</strong>：引證工研院/IFR官方數據之深度研調報告。<br>` +
+          `4. <strong>專案 02｜【我家是賣粥的】損益兩平儀表板</strong>：Chart.js 動態交叉圖與 AI 經營決策分析工具。<br>` +
+          `5. <strong>文武雙修生活極限探索</strong>：重機巡航、鋼琴十指演奏、萬呎跳傘與30米深潛。<br><br>` +
           `請點擊下方專屬按鈕，為您直接飛往各展示區：`,
         multiActions: [
           { targetId: 'project-hiwin', title: '🚀 上銀科技 3年高精密精修實績', subtitle: '微米工藝 × 滾珠螺桿' },
-          { targetId: 'industry-analysis', title: '📊 2026 產業深度剖析研調報告', subtitle: '152B+ 美元產值 × 機器人' },
+          { targetId: 'industry-analysis', title: '📊 專案 01：2026 產業深度剖析研調報告', subtitle: '152B+ 美元產值 × 機器人' },
+          { targetId: 'project-porridge-calculator', title: '🥣 專案 02：【我家是賣粥的】損益兩平儀表板', subtitle: 'CVP 計算機 × Chart.js 交叉圖' },
           { targetId: 'project-restaurant', title: '🏪 家庭餐廳第一線營運專案', subtitle: '尖峰調度 × 高抗壓情商' },
           { targetId: 'combat-power', title: '🎯 核心專業指標評估矩陣', subtitle: '99.8% 工藝精密度' }
         ]

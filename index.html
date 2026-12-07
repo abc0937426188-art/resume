@@ -135,6 +135,10 @@
             <i data-lucide="trending-up" class="w-3.5 h-3.5 text-cyan-400"></i>
             <span>產業深度剖析</span>
           </a>
+          <a href="#projects" class="hover:text-emerald-300 transition-colors flex items-center gap-1">
+            <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>專案成果</span>
+          </a>
           <a href="#education" class="hover:text-pink-300 transition-colors">學歷背景</a>
           <a href="#passions" class="hover:text-cyan-300 transition-colors">生活與探索</a>
 
@@ -185,6 +189,10 @@
       <a href="#industry-analysis" class="mobile-nav-link block py-2 text-cyan-300 flex items-center gap-2">
         <i data-lucide="trending-up" class="w-4 h-4 text-cyan-400"></i>
         <span>產業深度剖析</span>
+      </a>
+      <a href="#projects" class="mobile-nav-link block py-2 text-emerald-300 flex items-center gap-2">
+        <i data-lucide="layout-grid" class="w-4 h-4 text-emerald-400"></i>
+        <span>專案成果展示</span>
       </a>
       <a href="#education" class="mobile-nav-link block py-2 text-slate-300 hover:text-pink-400">學歷背景</a>
       <a href="#passions" class="mobile-nav-link block py-2 text-slate-300 hover:text-cyan-300">生活與探索</a>
@@ -1085,6 +1093,127 @@
 
     </section>
 
+    <!-- Featured Projects Section (專案成果展示) -->
+    <section id="projects" class="space-y-8 reveal-on-scroll scroll-mt-28">
+      <div class="flex items-center gap-3">
+        <div class="h-8 w-1.5 bg-gradient-to-b from-cyan-400 via-emerald-400 to-purple-500 rounded-full"></div>
+        <div>
+          <div class="flex items-center gap-3 flex-wrap">
+            <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">專案成果展示</h2>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-300 font-bold uppercase tracking-wider">
+              PORTFOLIO SHOWCASE
+            </span>
+          </div>
+          <p class="text-sm text-slate-400">Featured Projects &amp; Interactive Business Analytics</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 專案 01：產業深度剖析 -->
+        <div class="p-6 sm:p-7 rounded-2xl spotlight-card border border-cyan-500/30 flex flex-col justify-between gap-6 group">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-xs px-3 py-1 rounded-full bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 font-extrabold">
+                專案 01 ｜ 市場研調與數據視覺化
+              </span>
+              <span class="text-[11px] text-slate-400 font-mono">INDUSTRY ANALYTICS</span>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center shrink-0 border border-cyan-500/30 group-hover:scale-105 transition-transform">
+                <i data-lucide="trending-up" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-black text-white group-hover:text-cyan-300 transition-colors">
+                  2026 傳動、機器人與半導體產業深度剖析
+                </h3>
+                <p class="text-xs text-slate-400 mt-1">
+                  精修工藝視角 × 企業管理競爭矩陣研調系統
+                </p>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-300 leading-relaxed">
+              整合工研院產科國際所、IFR、TMBA 與 SEMI 官方數據，深入剖析全球 152 億美元線性傳動市場、CoWoS 先進封裝與人形機器人「行星滾柱螺桿」爆發成長曲線，並結合動態圖表與互動分頁呈現。
+            </p>
+
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/80 border border-cyan-500/25 text-cyan-200">全球競合矩陣</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/80 border border-cyan-500/25 text-cyan-200">CAGR 動態圖表</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/80 border border-cyan-500/25 text-cyan-200">權威數據引證</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+            <span class="text-xs text-slate-400">整合於履歷站內互動專區</span>
+            <a href="#industry-analysis" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/50 text-cyan-200 hover:text-white text-xs sm:text-sm font-bold transition-all">
+              <span>前往產業剖析</span>
+              <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 專案 02：【我家是賣粥的】商業損益兩平與利潤模擬儀表板 -->
+        <div id="project-porridge-calculator" class="p-6 sm:p-7 rounded-2xl spotlight-card border border-emerald-500/40 flex flex-col justify-between gap-6 group scroll-mt-28">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-xs px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-400/50 text-emerald-300 font-extrabold">
+                專案 02 ｜ 互動式財務決策儀表板
+              </span>
+              <span class="text-[11px] text-emerald-400/90 font-mono">CVP BREAK-EVEN APP</span>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-300 flex items-center justify-center shrink-0 border border-emerald-400/40 group-hover:scale-105 transition-transform">
+                <i data-lucide="calculator" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-black text-white group-hover:text-emerald-300 transition-colors">
+                  【我家是賣粥的】商業損益兩平與利潤模擬儀表板
+                </h3>
+                <p class="text-xs text-slate-400 mt-1">
+                  餐飲門市實務 × 企管本量利 (CVP) 即時決策工具
+                </p>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-300 leading-relaxed">
+              以家庭餐飲經營情境為模型（預設月固定成本 NT$ 100,000、平均售價 NT$ 150、單位變動成本 NT$ 9），打造具備 4 維度滑桿即時連動、三大 KPI 監控、Chart.js 損益兩平交叉曲線及 AI 白話經營診斷建議的純前端互動計算機。
+            </p>
+
+            <div class="grid grid-cols-3 gap-2.5 p-3 rounded-xl bg-slate-950/60 border border-emerald-500/20 text-center">
+              <div>
+                <div class="text-[10px] text-slate-400">月固定成本</div>
+                <div class="text-xs sm:text-sm font-black text-white">NT$ 100,000</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400">售價 / 變動成本</div>
+                <div class="text-xs sm:text-sm font-black text-cyan-300">150 / 9 元</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400">損益兩平點</div>
+                <div class="text-xs sm:text-sm font-black text-emerald-400">710 件/月</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/80 border border-emerald-500/25 text-emerald-200">Chart.js 損益交叉圖</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/80 border border-emerald-500/25 text-emerald-200">AI 經營決策建議</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/80 border border-emerald-500/25 text-emerald-200">純前端單檔應用</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3 flex-wrap">
+            <span class="text-xs text-slate-400 font-mono">calculator.html</span>
+            <a href="calculator.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-600 hover:from-emerald-400 hover:to-cyan-500 text-slate-950 font-black text-xs sm:text-sm transition-all shadow-lg shadow-emerald-500/25 hover:scale-[1.02]">
+              <span>開啟互動儀表板</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Education Section (學歷背景) -->
     <section id="education" class="space-y-8 reveal-on-scroll scroll-mt-28">
       <div class="flex items-center gap-3">
@@ -1362,6 +1491,9 @@
         </button>
         <button class="ai-quick-btn text-[11px] px-2.5 py-1 rounded-full bg-purple-950/60 border border-purple-500/30 text-purple-300 hover:bg-purple-900/40 hover:border-purple-400 whitespace-nowrap transition-all" data-query="請介紹2026產業深度剖析研調報告">
           📊 產業深度剖析
+        </button>
+        <button class="ai-quick-btn text-[11px] px-2.5 py-1 rounded-full bg-emerald-950/60 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-900/40 hover:border-emerald-400 whitespace-nowrap transition-all" data-query="請介紹我家是賣粥的損益兩平計算機專案">
+          🥣 賣粥損益儀表板
         </button>
         <button class="ai-quick-btn text-[11px] px-2.5 py-1 rounded-full bg-pink-950/60 border border-pink-500/30 text-pink-300 hover:bg-pink-900/40 hover:border-pink-400 whitespace-nowrap transition-all" data-query="家庭餐廳經營與高壓營運專案">
           🏪 餐飲管理實務
